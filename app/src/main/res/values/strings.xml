@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Grama Khata</string>
+    <string name="add_customer">Add Customer</string>
+    <string name="edit_customer">Edit Customer</string>
+    <string name="delete_customer">Delete Customer</string>
+    <string name="search_hint">Search customers...</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+</resources>
