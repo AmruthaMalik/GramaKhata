@@ -95,23 +95,13 @@ Room Database (Local SQLite)
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/grama-khata.git
+(https://github.com/AmruthaMalik/GramaKhata.git)
 
 # Open in Android Studio
 # File → Open → select the project folder
 
 # Build and run on emulator or physical device
 ```
-
----
-
-## 🔮 Roadmap
-
-- [ ] Cloud Backup
-- [ ] PDF Export of statements
-- [ ] UPI Payment Integration
-- [ ] Analytics Dashboard
-- [ ] Multi-language Support (Kannada, Hindi, Tamil, etc.)
 
 ---
 
