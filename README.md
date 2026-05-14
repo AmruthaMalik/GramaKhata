@@ -63,9 +63,9 @@ Grama Khata digitizes this process into a clean, intuitive offline solution — 
     <td align="center"><b>Customer Details</b></td>
   </tr>
   <tr>
-    <td><img src="screenshots/dashboard.png" width="220"/></td>
-    <td><img src="screenshots/add_customer.png" width="220"/></td>
-    <td><img src="screenshots/customer_details.png" width="220"/></td>
+    <td><img src="screenshots/Homepage.jpeg" width="220"/></td>
+    <td><img src="screenshots/Add%20Customer.jpeg" width="220"/></td>
+    <td><img src="screenshots/Customer%20Details.jpeg" width="220"/></td>
   </tr>
 </table>
 
